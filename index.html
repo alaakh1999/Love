@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love You</title>
+    <link rel="stylesheet" href="Css/bootstrap.min.css">
+    <link rel="stylesheet" href="Css/style.css">
+</head>
+
+<body class="bg-danger-subtle">
+
+    <div class="container-fluid  py-5 d-flex flex-column">
+        <form class="container bg-light shadow d-flex p-4 rounded-3 justify-content-center align-items-center flex-column">
+            <h2 class="display-4 fw-semibold">Ibrahim</h2>
+            <h3 class="display-5 fw-semibold">Will You Be My Valentine?</h3>
+            <div class="d-flex gap-3 py-3 justify-content-center ">
+                <button type="button" onclick="showYes()" class="btn btn-lg btn-success text-uppercase">Yes</button>
+                <button type="button" onclick="showNo()" class="btn btn-lg btn-danger text-uppercase ">No</button>
+            </div>
+            <div id="yesImg" class="d-none  py-4">
+                <img src="Img/TIAMO STUDIO (192).jpg" class="img-fluid  rounded mb-3 shadow" alt="babe">
+                <h3 class="display-3 text-capitalize">Love you babe &#128536</h3>
+            </div>
+            <div class="d-none py-4" id="noImg">
+
+                <img src="Img/TIAMO STUDIO (141).jpg" class="img-fluid  rounded mb-3 shadow" alt="babe">
+                <a href="index.html" id="backBtn" class="btn btn-lg btn-danger text-capitalize d-none">You don't really have a choice i'm your valentine &#128521 &#128539</a>
+            </div>
+        </form>
+
+        <script src="Js/main.js"></script>
+</body>
+
+</html>
